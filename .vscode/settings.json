@@ -1,0 +1,5 @@
+{
+  "dart.flutterShowEmulators": true,
+  "dart.promptToSelectDevice": true,
+  "dart.flutterHotReloadOnSave": true
+}
